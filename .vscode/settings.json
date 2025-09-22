@@ -1,7 +1,8 @@
-{
-	"python.languageServer": "Pylance",
-	"python.analysis.typeCheckingMode": "basic", // or "strict"
-	"python.analysis.diagnosticSeverityOverrides": {
-		"reportMissingImports": "none", // suppresses unresolved import errors
-	}
-}
+// Can not be used when pyright is used in pyproject.toml
+// {
+// 	"python.languageServer": "Pylance",
+// 	"python.analysis.typeCheckingMode": "basic", // or "strict"
+// 	"python.analysis.diagnosticSeverityOverrides": {
+// 		"reportMissingImports": "none", // suppresses unresolved import errors
+// 	}
+// }

@@ -14,9 +14,21 @@ dependencies = [
 [tool.poetry]
 packages = [{ include = "my_playground", from = "src" }]
 
+[tool.poetry.group.dev.dependencies]
+pyright = {extras = ["nodejs"], version = "^1.1.405"}
+
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
+
+[tool.pyright]
+typeCheckingMode = "strict"
+pythonVersion = "3.12"
+include = ["src", "tests"]
+exclude = ["**/__pycache__", ".venv"]
+# If CI/virtualenv resolution is needed:
+# venvPath = "."
+# venv = ".venv"
 
 [project.scripts]
 decorators = "my_playground.decorators.run_decorators:main"

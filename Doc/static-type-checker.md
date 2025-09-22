@@ -119,6 +119,16 @@ exclude = '(^\.venv/|/__pycache__/)'
 
 ---
 
+## Commands
+
+`poetry run pyright`
+
+`poetry run pyright <path>`
+
+`poetry run pyright src/my_playground/generics/`
+
+`poetry run pyright --help`
+
 ## Practical recommendation
 
 Because you already use **Pylance**, the **simplest way to remove surprises** is to add **Pyright** to CI (via `npx` or the Python wrapper) and make it the gate. If you rely on Mypy-only plugins, keep Mypy too (or just for the plugin-reliant subpackages). ([Visual Studio Marketplace][10])
