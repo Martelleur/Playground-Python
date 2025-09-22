@@ -1,0 +1,23 @@
+[project]
+name = "my-playground"
+version = "0.1.0"
+description = "Used to test python features and tools"
+authors = [
+    {name = "Joel Martelleur",email = "joel.martelleur@gmail.com"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{ include = "my_playground", from = "src" }]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[project.scripts]
+decorators = "my_playground.decorators.run_decorators:main"
+generics = "my_playground.generics.run_generics:main"

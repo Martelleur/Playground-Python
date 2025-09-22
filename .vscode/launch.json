@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Python",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+    //   "args": [
+    //     "--help", "Help text",
+    //   ],
+      "console": "integratedTerminal",
+      "justMyCode": false
+    }
+  ]
+}
